@@ -1,0 +1,97 @@
+form input {
+    border: #fffefe;
+    border-radius: 30px 5px 30px 5px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 10px;
+    margin: 15px;
+    width: 300px;
+    height: 50px;
+}
+form input:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+}
+form button{
+border: #726363;
+    border-radius: 10px;
+    background-color: #fffefe;
+   margin-right: 20px;
+   width: 100px;
+   height: 40px;
+    
+}
+form button:hover{
+    border: solid 3px #fffefe;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+form{
+    margin-top: 7%;
+    display: inline-block;
+    margin-left: 200px;
+    background-color: #726363;
+   width: 700px;
+   padding: 50px;
+   text-align: center;
+}
+.add{
+    margin-top: 40px;
+    margin-left: 250px;
+    display: inline-flex;
+}
+textarea{
+    border: #fffefe;
+    border-radius: 30px 5px 30px 5px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 10px;
+    margin: 20px;
+    width: 500px;
+    height: 150px;
+}
+
+.add-book{
+    background-color: rgb(226, 226, 255);
+   border-radius: 10px;
+    padding: 30px;
+    font-size: xx-large;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+   margin: 50px;
+}
+
+article div a {
+    text-decoration: none;
+    color: rgb(6, 4, 17);
+
+}
+
+article div a:hover {
+    text-decoration: none;
+    color: rgb(182, 109, 13);
+    box-shadow: rgba(23, 23, 49, 0.25) 0px 14px 28px, rgba(22, 11, 48, 0.267) 0px 10px 10px;
+}
+.container2{
+    margin-right: 400px;
+    margin-bottom: 100px;
+    display: flex;
+    padding: 50px;
+}
+body{
+    background-color: #3a3a3a46;
+}
+.cat-book{
+    height: 200px;
+    background-color: rgb(226, 226, 255);
+    border-radius: 10px;
+     padding: 30px;
+     font-size: xx-large;
+     box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+   margin: 20px;
+   text-align: center;
+}
+.row .cat-book a{
+text-decoration: none;
+color: rgb(17, 10, 51);
+}
+.cat-book:hover{
+    box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    color: aqua;
+    }

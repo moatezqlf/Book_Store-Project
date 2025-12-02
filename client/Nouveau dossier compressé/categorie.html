@@ -1,0 +1,350 @@
+     
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>category</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+  <script src="https://use.fontawesome.com/6c5fb23c6b.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" 
+  integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    
+  <style>
+  *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+   width: 100%;
+  height: 150%; 
+  background: #fff1f0;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.services-box
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.service
+{
+  margin: 10px;
+}
+
+.flip-box {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  border: 1px solid #f1f1f1;  
+  border-radius: 10px;
+  perspective: 1000px;
+}
+
+.flip-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flip-box:hover .flip-box-inner {
+    box-shadow:1px 1px 10px  #4183c0fd;
+}
+
+.flip-box-front, .flip-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.flip-box-front {
+  background-color: #fff;
+  color: black;
+  border-radius: 10px;
+}
+
+.flip-box-front img
+{
+  height: 100px;
+  width: 70px;
+} 
+
+.flip-box-back {
+  background-color: #ffffff;
+  color: #000;
+  transform: rotateY(180deg);
+  border-radius: 10px;
+  padding: 16px;
+} 
+.article1{ 
+    
+    margin: 100px 200px 5px 200px;
+    padding: 30px;
+    background-color: #ffb99bea; 
+    text-align: center;
+    font-size: 10px;
+    font-family: 'Segoe UI';
+    color: #35322c;
+    box-shadow: 1px 1px 10px  #35322c96; 
+     border-radius: 1rem;
+    
+}  
+  </style>
+</head>
+
+<body>
+  <nav class="navbar fixed-top navbar-expand-sm navbar-dark " style="background-color:#2d4263c5">
+    <div class="container">
+    <a href="" class="navbar-brand mb-0 h1" style="color: #C84B31;">
+        <img class="d-inline-blocck aling-top" src="./static/img/logo.jpg" alt="" width="30" height="30">
+        متجر الكتب</a>
+        <button type="button" data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav"   
+        class="navbar-toggler"
+        aria-controls="navbarNav"
+        aria-expanded="false"  
+        aria-label="Toggle navigation" >
+        <span class="navbar-toggler-icon"></span>
+       </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item active"> 
+                 <a href="" class="nav-link "> رئيسية</a></li>
+            <li class="nav-item "> 
+                <a href="" class="nav-link"> المؤلفون </a></li>
+            <li class="nav-item "> 
+                <a href="" class="nav-link active"> الاقسام </a></li>
+                <li class="nav-item "> 
+                    <a href="" class="nav-link"> من نحن</a></li>
+            
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" 
+                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    الاكثر بيعا
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">هذا الشهر</a>
+                  <a class="dropdown-item" href="#">هذا اليوم</a>
+                </div>
+              </li>
+       
+        </ul>
+    </div>
+  
+    
+    <form class="d-flex">
+      <!--   <input type="text" class="form-control me-2">   
+    <button type="button" class="btn " style="background-color: blue;">Dark</button>
+ -->  
+
+        <button type="submit" class="btn btn-danger" 
+        style="margin-right: 10px;">الدخول</button> 
+        
+        <button type="submit" class="btn btn-outline-danger "  >انشاء حساب </button>
+    </form>
+</div>
+</nav>
+
+   <article class="article1">
+    <h2 style="text-shadow  : 3px 3px 4px  #c0b5a1ab  ;"> "مهما كان هدفك كبيراً فهو قابل للتحقيق لو قسمته الى قطع انت قادر على التهامها بسهولة.
+        "  </h2> 
+         <span style="font-style: oblique;">-T.S ELIOT 1948 , p:86 -</span>
+         <br> 
+         
+</article>
+
+  <div class="services-box">
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>روايات  </h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            
+            <h2>الفكر و الثقافة العامة</h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>العلوم الاسلامية</h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>مجموعة قصص </h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>التاريخ و الحضارات</h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>الشعر</h2>
+          </div>
+          <div class="flip-box-back">
+            <p> </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>مدكرات و سير داتية</h2>
+          </div>
+          <div class="flip-box-back">
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <!-- <img src="person-fill.svg"> -->
+            <h2>قصص النبياء</h2>
+          </div>
+          <div class="flip-box-back">
+            <p>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="service">
+        <div class="flip-box">
+          <div class="flip-box-inner">
+            <div class="flip-box-front">
+              <!-- <img src="person-fill.svg"> -->
+              <h2>الاديان</h2>
+            </div>
+            <div class="flip-box-back">
+              <p>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="flip-box">
+          <div class="flip-box-inner">
+            <div class="flip-box-front">
+              <!-- <img src="person-fill.svg"> -->
+              <h2>التفاسير</h2>
+            </div>
+            <div class="flip-box-back">
+              <p>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="flip-box">
+          <div class="flip-box-inner">
+            <div class="flip-box-front">
+              <!-- <img src="person-fill.svg"> -->
+              <h2>علم النفس</h2>
+            </div>
+            <div class="flip-box-back">
+              <p>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="service">
+        <div class="flip-box">
+          <div class="flip-box-inner">
+            <div class="flip-box-front">
+              <!-- <img src="person-fill.svg"> -->
+              <h2>السياسة</h2>
+            </div>
+            <div class="flip-box-back">
+              <p>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+  </div>
+</body>
+
+</html>
+
+

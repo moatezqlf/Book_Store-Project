@@ -1,0 +1,301 @@
+/*---------------------------------HOME----------------------------*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.footer-nav  a{
+    color: #C84B31;
+    text-decoration: none;
+}
+.footer-nav  a:hover{
+    color: rgb(255, 255, 255);
+    padding-left: 10px;
+}
+li{
+    list-style: none;  
+}
+.book{
+    height:350px;
+    color: rgb(26, 26, 26);
+    background-color: rgba(211, 202, 202, 0.726);
+    /*border-radius: 30px 30px 0px 0px;
+    border: 1px solid rgba(51, 51, 51, 0.664);
+*/
+margin: 20px;
+border: 4px ridge   #2d4263c5;
+
+}
+.book:hover{
+    border: 4px ridge  #c84a31b9;
+    margin-top: -12px;
+}
+.price{
+    background-color: #c7533cb7;
+    padding: 5px;
+    color: black;
+}
+.book a{
+    text-decoration: none; 
+    color: rgb(26, 26, 26);
+    text-align: center;
+}
+.nom-store{
+    color: #c84a31;
+    font-family:    Arial, 'Times New Roman', Helvetica;
+    font-size: 30px;
+    margin-top: 100px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;*/
+    margin-left: 20px;
+}
+.number{
+    margin-top: 50px;
+    margin-left: 25px; 
+    color: #c84a31;
+    font-family:  Arial, 'Times New Roman',  Helvetica;
+    font-size: 20px;
+    padding: 30px;
+    border-radius: 100px 30px 100px 30px;
+    background-color: rgb(19, 18, 18);
+}
+
+/* ------------------- FOOTER--------*/
+
+footer{
+     /*position: absolute;*/
+     bottom: 0;
+     left: 0;
+     right: 0;
+    background: #151d29;
+    height: auto;
+    width: 100vw;
+    padding-top: 40px;
+    color: #fff;
+}
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+/*
+.footer-content h3{
+    font-size: 2.1rem;
+    font-weight: 500;
+        
+    line-height: 3rem;
+}*/
+/*
+.footer-content p{
+    max-width: 500px;
+    margin: 10px auto;
+    line-height: 28px;
+    font-size: 14px;
+    color: #cacdd2;
+}
+*/
+.socials{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0 3rem 0;
+}
+.socials li{
+    margin: 0 10px;
+}
+.socials a{
+    text-decoration: none;
+    color: #fff;
+    border: 1.1px solid white;
+    padding: 5px;
+    border-radius: 50%;
+}
+.socials a i{
+    font-size: 1.1rem;
+    width: 20px;
+    transition: color .4s ease;
+}
+.socials a:hover i{
+    color: #C84B31;
+}
+
+/*-------------------------------BOOK-LIST----------------------------*/
+
+.book-list{
+   
+    padding-top: 100px; 
+    background-color: #151d298a;
+}
+#head{
+    background-color: #151d29d8;
+    color: #cacdd2;
+    text-align: center;
+    padding: 20px;
+    padding-top: 70px;
+
+}
+
+/*--------------about------------*/
+.slider{
+    height: 500px;
+    position: relative;
+    width: 1000px;
+
+}
+.slider #about{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    opacity: 0;
+    transition: opacity .5s;
+    background-color: #151d29e8;
+    margin-top: 70px;
+    border-radius: 300px 100px 300px 100px;
+}
+.slider #about.active2{
+    opacity: 1;
+}
+.suivant , .precedent{
+    color: #fff;
+    font-size: 3rem;
+    position: absolute;
+    top: 60%;
+    transform: translate(-50%);
+
+}
+
+.suivant{
+    right: 1rem;
+    cursor: pointer;
+}
+.precedent{
+    left: 5rem;
+    cursor: pointer;
+}
+#about span{
+   
+    padding: 20px;
+    font-size: 20px;
+    color: #cacdd2;
+    top: 40%;
+    left: 15rem;
+    position: absolute;
+}
+.comment{
+    background-color: #ffffff4d;
+    margin-top: 100px;
+    padding: 20px;
+    text-align: center;
+    font-size: 25px;
+}
+.comment textarea{
+    padding: 10px;
+    height: 200px;
+    width: 700px;
+    border-radius: 15px;
+   box-shadow: rgba(100, 100, 111, 0.2) 
+   0px 7px 29px 0px;
+    border: solid 1px rgba(146, 145, 145, 0.863);
+}
+.comment textarea:hover{
+    box-shadow: rgba(29, 29, 49, 0.747) 
+    0px 7px 29px 0px;
+
+}
+/*-------------------------icon----------------*/
+.wrapper .icon{
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 22px;
+    display: inline-block;
+    align-items: center;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    color: #333;
+    text-decoration: none;
+  }
+  .wrapper .tooltip {
+    position: absolute;
+    top: 0;
+    line-height: 1.5;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #ffffff;
+    padding: 5px 8px;
+    border-radius: 5px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+  .wrapper .tooltip::before {
+    position: absolute;
+    content: "";
+    height: 8px;
+    width: 8px;
+    background-color: #ffffff;
+    bottom: -3px;
+    left: 50%;
+    transform: translate(-50%) rotate(45deg);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+  .wrapper .icon:hover .tooltip {
+    top: -45px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .wrapper .icon:hover span,
+  .wrapper .icon:hover .tooltip {
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+  }
+  .wrapper .facebook:hover,
+  .wrapper .facebook:hover .tooltip,
+  .wrapper .facebook:hover .tooltip::before {
+    background-color: #3b5999;
+    color: #ffffff;
+  }
+  .wrapper .twitter:hover,
+  .wrapper .twitter:hover .tooltip,
+  .wrapper .twitter:hover .tooltip::before {
+    background-color: #46c1f6;
+    color: #ffffff;
+  }
+  .wrapper .instagram:hover,
+  .wrapper .instagram:hover .tooltip,
+  .wrapper .instagram:hover .tooltip::before {
+    background-color: #e1306c;
+    color: #ffffff;
+  }
+  .wrapper .google:hover,
+  .wrapper .google:hover .tooltip,
+  .wrapper .google:hover .tooltip::before {
+    background-color: #642a2a;
+    color: #ffffff;
+  }
+  .wrapper .youtube:hover,
+  .wrapper .youtube:hover .tooltip,
+  .wrapper .youtube:hover .tooltip::before {
+    background-color: #de463b;
+    color: #ffffff;
+  }
+  .wrapper .linkedin:hover,
+  .wrapper .linkedin:hover .tooltip,
+  .wrapper .linkedin:hover .tooltip::before {
+    background-color: #30426b;
+    color: #ffffff;
+  }
+  

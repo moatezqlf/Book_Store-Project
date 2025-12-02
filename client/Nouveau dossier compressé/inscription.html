@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscription</title>
+</head>
+<body>
+    <style>
+
+
+.login-page {
+  width: 1000px;
+  padding: 8% 0 0;
+  margin: auto;
+
+}
+
+.login-page .form .login{
+  margin-top: -31px;
+margin-bottom: 26px;
+}
+.form {
+  position: relative;
+  z-index: 1;
+  background: #2321ba60;
+  max-width: 450px;
+  margin: 0 auto 100px;
+  padding: 45px;
+  text-align: center;
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5), 0 5px 5px 0 rgba(0, 0, 0, 0.25);
+}
+.form input {
+  font-family: "Roboto", sans-serif;
+  outline: 0;
+  background: #f2f2f2;
+  width: 100%;
+  border: 0;
+  margin: 0 0 15px;
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+.form input:hover{
+    
+  background-color: #FFFFFF;
+  box-shadow:1px 1px 10px  #fd0000fd
+
+}
+.form button {
+   
+  display: inline-block;
+  background-color: #19547B;
+  padding: 20px;
+  width: 200px;
+  color: #ffffff;
+  text-align: center;
+  border: 4px double #cccccc; /* add this line */
+  border-radius: 50px; /* add this line */
+  font-size: 28px; /* add this line */
+
+}
+.form button:hover{
+    background-color: rgba(228, 91, 56, 0.618);
+}
+
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 300px;
+  margin: 0 auto;
+}
+.form .message a {
+  color: #4CAF50;
+  text-decoration: none;
+} 
+header{
+    
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+
+#compt-home{
+    margin-left: 950px;
+    margin-top: -10px;
+    
+}
+.log-in{
+    font-size: 18px;
+    font-family: 'Segoe UI' ;
+    color: #35322c;
+    text-shadow  : 1px 1px 4px  #35322c77  ;
+    /*border: solid 2px #ce2828;*/
+    border-radius: 5px 5px 5px 5px ;
+    background-color: #cc704b52;
+    padding: 4px 15px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.log-in:hover {
+    box-shadow: 0 8px 15px 0 #35322c57;
+    background-color: #cc704b85;
+}
+.home-icon {
+    background-image: url('../img/home.png');
+    background-size: 30%;
+    padding-top: 32px;
+    
+}
+.auteur-icon {
+    background-image: url('../img/auteur.png');
+    background-size: 40%;
+    padding-top: 35px;
+   
+}
+
+.category-icon{
+    background-image: url('../img/category.png');
+    background-size: 30%;
+    padding-top: 35px;
+}
+.max-icon{
+    background-image: url('../img/max.png');
+    background-size: 30%;
+    padding-top: 37px;
+}
+.icon{
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position:center top;
+}
+.home-icon:hover ,  .category-icon:hover ,  .max-icon:hover{
+    background-size: 35%;
+}
+.auteur-icon:hover {
+    background-size: 45%;
+}
+/* nav a {
+    padding: 40px 30px 3px 30px;
+    font-size: 15px;
+    font-style: normal;
+    display:inline-block;
+    margin: 0 20px ;
+    
+}
+nav{
+    padding: 2px;
+    margin-top: 5px; 
+    text-align: center;
+    background-color: #E8C07D;
+    border: solid 0px #35322ca4;
+    border-radius: 40px;
+    text-shadow  : 1px 1px 4px  #35322c96  ;
+    box-shadow: 1px 1px 10px  #35322c96;
+    position:fixed ;
+    top: 0px; left: 0px;right: 0px;
+    width: 100%;
+} */
+
+a {
+    text-decoration: none;  
+    color: rgb(46, 46, 41);
+    font-family: 'Segoe UI';
+    
+}
+a:hover{
+    color: rgb(0, 0, 0);
+   
+}
+
+.article1{
+    
+    margin: 100px 200px 10px 200px;
+    padding: 10px;
+    background-color: #ffb99bea;
+    
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Segoe UI';
+    color: #35322c;
+    box-shadow: 1px 1px 10px  #35322c96;
+    
+}
+.search-container{
+    background: #fff;
+    height: 30px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.8s;
+box-shadow:  4px 4px 6px 0 rgba(255,255,255,.3),
+              -4px -4px 6px 0 rgba(116, 125, 136, .2), 
+    inset -4px -4px 6px 0 rgba(255,255,255,.2),
+    inset 4px 4px 6px 0 rgba(0, 0, 0, .2);
+    margin-left: 20px;
+}
+.body2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.search-container:hover > .search-input{
+    width: 400px;
+}
+
+.search-container .search-input{
+    background: transparent;
+    border: none;
+    outline:none;
+    width: 0px;
+    font-weight: 500;
+    font-size: 16px;
+    transition: 0.8s;
+
+}
+
+.search-container .search-btn .fas{
+    color: #cc704bd5;
+}
+
+@keyframes hoverShake {
+  0% {transform: skew(0deg,0deg);}
+  25% {transform: skew(5deg, 5deg);}
+  75% {transform: skew(-5deg, -5deg);}
+  100% {transform: skew(0deg,0deg);}
+}
+
+.search-container:hover{
+  animation: hoverShake 0.15s linear 3;
+}
+.home-icon {
+    background-image: url('../img/home.png');
+    background-size: 30%;
+    padding-top: 32px;
+    
+}
+.auteur-icon {
+    background-image: url('../img/auteur.png');
+    background-size: 40%;
+    padding-top: 35px;
+   
+}
+
+.category-icon{
+    background-image: url('../img/category.png');
+    background-size: 30%;
+    padding-top: 35px;
+}
+.max-icon{
+    background-image: url('../img/max.png');
+    background-size: 30%;
+    padding-top: 37px;
+}
+.icon{
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position:center top;
+}
+
+
+    </style>
+ <!-- <header>
+    <img src=".." alt="..">
+   <div id="compt-home">
+    <a href="#" class="log-in"> login </a>
+    <a href="#" class="create"> create an account </a>
+   </div>
+    
+  
+   
+    <button class="log-in">login</button>
+    <button class="create">create an account</button>
+   --> 
+  
+<!-- </header>
+ 
+
+<!-- <article class="article1">
+   <h1 style="text-shadow  : 3px 3px 4px  #c0b5a1ab  ;"> " We read many books , because we cannot know enough people "  </h1> 
+        <span style="font-style: oblique;">-T.S ELIOT 1948 , p:86 -</span>
+        <br>
+        <div class="body2">
+            <h1 style="text-shadow  : 3px 3px 4px  #c0b5a1ab  ;"> SEARCH A BOOK :</h1>
+            <div class="search-container">
+                <input type="text" name="search" placeholder="Search..." class="search-input">
+                <a href="#" class="search-btn">
+                <i class="fas fa-search"></i>
+                </a>
+                </i>
+            </div>
+        </div>
+        
+    </article> -->
+   
+    <!-- <nav>
+        <a  href="#home" class="home-icon icon">home </a>
+        <a href="#about" class="category-icon icon">category</a>
+        <a href="#contact" class="auteur-icon icon">auteur</a>
+        <a href="#contact" class="max-icon icon ">max vente </a>
+    
+    </nav> -->
+    
+
+
+
+    <div class="login-page">
+        <div class="form">
+          <div class="login">
+            <div class="login-header">
+              <h2>Inscription</h2>
+              <p>Please enter your credentials to login.</p>
+              
+            </div>
+          </div>
+         
+          <form class="login-form">
+            <input type="text" placeholder="Nom" />
+            <input type="text" placeholder="Prenom"/><br>
+            <input type="text" placeholder="Email"/>
+            <input type="text" placeholder="Password"/><br>
+            <input type="text" placeholder="address"/>
+            <input type="text" placeholder="Telephone"/>
+           <br>
+            <button>login</button>
+            <p class="message"> Already have an account!!<a href="log in.html">Click hier</a> </p>
+            
+          </form>
+       
+          <script>
+           window.onscroll = ()=> {
+            
+            if(window.scrollY> 80){
+                document.querySelector('nav').classList.add('active');
+            }else{
+                document.querySelector('nav').classList.remove('active');
+            }
+
+           }
+           
+           window.onload = ()=> {
+            
+            if(window.scrollY> 80){
+                document.querySelector('nav').classList.add('active');
+            }else{
+                document.querySelector('nav').classList.remove('active');
+            }
+
+           }
+
+
+          </script>
+
+</body>
+</html>

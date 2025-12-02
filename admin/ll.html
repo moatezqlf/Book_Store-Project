@@ -1,0 +1,221 @@
+
+<html>
+  <head>
+    <style type="text/css">
+        .tox-statusbar__branding
+         {
+             display:none;
+         }
+         
+         .tox-notification__body
+         {
+             display:none;
+         }
+         
+         .tox-notifications-container
+         {
+             display:none;
+         }
+      </style>
+       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+       
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+  
+  
+  /* Fixed sidenav, full height */
+  .sidenav {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    padding-top: 20px;
+  }
+  
+  /* Style the sidenav links and the dropdown button */
+  .sidenav a, .dropdown-btn {
+    padding: 6px 8px 6px 16px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #818181;
+    display: block;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: right;
+    cursor: pointer;
+    outline: none;
+  }
+  
+  /* On mouse-over */
+  .sidenav a:hover, .dropdown-btn:hover {
+    color: #f1f1f1;
+  }
+  
+  /* Main content */
+  .main {
+    margin-right: 200px; /* Same as the width of the sidenav */
+    font-size: 20px; /* Increased text to enable scrolling */
+    padding: 0px 10px;
+  }
+  
+  /* Add an active class to the active dropdown button */
+  .active {
+    background-color: #726363;
+    color: white;
+  }
+  
+  /* Dropdown container (hidden by default). Optional: add a lighter background color and some left padding to change the design of the dropdown content */
+  .dropdown-container {
+    display: none;
+    background-color: #262626;
+    padding-left: 8px;
+  }
+  
+  /* Optional: Style the caret down icon */
+  .fa-caret-down {
+      float: left;
+      padding-right: 8px;
+  }
+  
+  /* Some media queries for responsiveness */
+  @media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+  }
+    <style>
+    
+body{
+    background-image: url('./static/img/a\ \(1\).jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;  
+    /*font-family: 'Questrial', 'Tajawal', sans-serif!important;*/
+    font-family: 'Segoe UI' , sans-serif;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    font-family: "Roboto", sans-serif;
+
+}
+      .form-container {
+        width: 500px;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid gray;
+        border-radius: 10px;
+        margin-top: 5%;
+       background-color:rgba(255, 255, 255, 0.562);
+      }
+      label {
+        font-weight: bold;
+        margin-top: 10px;
+        display: block;
+      }
+      input[type="text"], textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        box-sizing: border-box;
+        border-radius: 5px;
+        border: 1px solid gray;
+      }
+      input[type="number"], textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        box-sizing: border-box;
+        border-radius: 5px;
+        border: 1px solid gray;
+      }
+      input[type="submit"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 20px;
+        background-color: lightgray;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidenav">
+        <button class="dropdown-btn">الرئيسية 
+            <i class="fa fa-caret-down"></i>
+         </button>
+                <div class="dropdown-container">
+                    <a href="slide-home.html"> الشريط الترحيبي</a>
+                      <!--   <a href="search.html"> واجهة البحث  </a>  -->  
+                </div>
+        <button class="dropdown-btn">الاقسام 
+            <i class="fa fa-caret-down"></i>
+         </button>
+                <div class="dropdown-container">
+                    
+                    <a href="list-cat.html"> قائمة الاقسام </a>
+                    <a href="edit-cat.html"> اضافة/حذف/تعديل قسم </a>
+                </div>
+        <button class="dropdown-btn">المؤلفون 
+            <i class="fa fa-caret-down"></i>
+         </button>
+                <div class="dropdown-container">
+                   
+                    <a href="list-aut.html"> قائمة المؤلفين </a>
+                    <a href="edit-aut.html"> اضافة/حذف/تعديل مؤلف </a>
+                </div>
+                <a href="footer.html">تذييل الصفحة </a>
+    </div>    
+    <div class="form-container">
+      <form>
+        <label>Titre du livre :</label>
+        <input type="text" name="book-title" required>
+        
+        <label>ISBN  livre :</label>
+        <input type="number" name="ISBN-title" required>
+
+        <label>Auteur :</label>
+        <input type="text" name="book-author" required>
+        
+        <label>Prix de livre  :</label>
+        <input type="number" name="Prix_Livre" required>
+        
+        <label>nombre de page:</label>
+        <input type="number" name="book-author" required>
+        
+        <label>id de categorie:</label>
+        <input type="number" name="id-cat" required>
+
+        <label>Description :</label>
+        <textarea name="book-description"></textarea>
+
+        <input type="submit" value="Envoyer">
+      </form>
+    </div>
+
+
+
+    <script>
+        /* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
+        var dropdown = document.getElementsByClassName("dropdown-btn");
+        var i;
+        
+        for (i = 0; i < dropdown.length; i++) {
+          dropdown[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var dropdownContent = this.nextElementSibling;
+            if (dropdownContent.style.display === "block") {
+              dropdownContent.style.display = "none";
+            } else {
+              dropdownContent.style.display = "block";
+            }
+          });
+        }
+        </script>
+  </body>
+</html>

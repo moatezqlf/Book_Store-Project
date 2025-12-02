@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-grid.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-grid.css.map">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-grid.min.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-reboot.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-reboot.css.map">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap-reboot.min.css.map">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap.css.map">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap.min.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/bootstrap.min.css.map">
+     <link rel="stylesheet" href="./static/css/css-search.css">
+     <link rel="stylesheet" href="./static/css/style.css">
+     <link rel="stylesheet" href="./static/bootstrap/css/aos.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+     <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ 
+    <title>Panier</title>
+    <style>
+
+         body{
+            
+    background-image: url('./static/img/pexels-abby-chung-1106468.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;  
+    /*font-family: 'Questrial', 'Tajawal', sans-serif!important;*/
+    font-family: 'Segoe UI' , sans-serif;
+  
+}
+    .container2{
+        padding: 10%;
+        border: #C84B31 solid 2px;
+}
+.row {
+        display: flex;
+      }
+      .col {
+        flex: 1; 
+        padding: 1em;
+        border: solid;
+      }
+     
+      input {
+  
+  padding: 6px 10px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+    </style>
+</head>
+<body>
+      <!--   -----------------MENU-----------------------------   -->
+      <nav class="navbar fixed-top navbar-expand-sm navbar-dark " style="background-color:#2d4263c5">
+        <div class="container">
+        <a href="" class="navbar-brand mb-0 h1" style="color: #C84B31;">
+            <img class="d-inline-blocck aling-top" src="./static/img/logo.jpg" alt="" width="30" height="30">
+            متجر الكتب</a>
+            <button type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav"   
+            class="navbar-toggler"
+            aria-controls="navbarNav"
+            aria-expanded="false"  
+            aria-label="Toggle navigation" >
+            <span class="navbar-toggler-icon"></span>
+           </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active"> 
+                     <a href="./index.html" class="nav-link active"> <i class="fa-solid fa-house"></i> رئيسية</a></li>
+                <li class="nav-item "> 
+                    <a href="./auteur.html" class="nav-link"> <i class="fa-solid fa-users"></i>  المؤلفون </a></li>
+                <li class="nav-item "> 
+                    <a href="./categorie.html" class="nav-link"> <i class="fa-solid fa-list"></i> الاقسام </a></li>
+                    <li class="nav-item "> 
+                        <a href="./about.html" class="nav-link"> <i class="fa-solid fa-hand-holding-heart"></i> من نحن</a></li>
+                      
+                        <li class="nav-item "> 
+                            <a href="./max-vent.html" class="nav-link"> <i class="fa-solid fa-star"></i> الاكثر مبيعا</a></li>
+           
+            </ul>
+        </div>
+      
+        
+        <div class="d-flex"> 
+       
+            <a href="./log-in.html" > <button type="submit" class="btn btn-danger" 
+                style="margin-left: 10px;">   الدخول   </button> </a> 
+           
+            
+           <a href="./inscription.html"><button type="submit" class="btn btn-outline-danger " >انشاء حساب </button></a> 
+        </div>
+    </div>
+    </nav>
+
+
+
+<article style="background-color: rgba(255, 255, 255, 0.774);">
+<div class="container" style="padding:5%;">
+
+    
+   
+        <div class="row justify-content-center" >
+           
+           <div class="col-lg-7 "
+            style="box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            background-color: rgb(255, 255, 255);
+            padding: 3%;
+            margin-top:4%">
+           <div class="row justify-content" >
+            <div class="col-sm-6 col-md-3 col-lg-6 col2">
+                <img src="./static/img/8.jpg" width="100%" height="100%">
+            </div>
+            <div class="col-sm-6 col-md-3 col-lg-6  col2" >
+                <p>
+                    <h3>السماح بالرحيل </h3>  <br>
+                    <h5>   <a href="">   د.ديفيدهوكينز  </a> </h5> <br>
+                    <span class="price">1000.00 DA</span> 
+                </p>
+                <h6> وصف الكاتب :</h6>
+                <p> <!--وصف تع الكاتب -->
+                    حائز على دكتوراه في الطب ، معروف على نطاق واسع في مجالات أبحاث الوعي والروحانية ، وقد كتب وعلم من منظور فريد لطبيب وعالم وصوفي من ذوي الخبرة. حصل على وسام فارس وتم تكريمه في جميع أنحاء العالم بألقاب مثل "المعلم الأول للتنوير" و بوديساتيفا. "    
+                </p>
+            </div>
+          
+        </div>
+           </div>
+           <div class="col-lg-1"></div>
+           <div class="col-lg-4 "
+           style="box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+           background-color: rgb(255, 255, 255);
+           padding: 3%;
+           margin-top: 4%;">
+          <h3> وصف الكتاب:</h3>
+          <p> <!--وصف تع الكتاب -->
+            يشرح كتاب السماح بالرحيل آلية بسيطة وفعالة يمكن من خلالها التخلص من معوقات التنوير، والتحرر من السلبية، حيث كان الهدف الأساسي للمؤلف خلال عدة عقود من الممارسة النفسية السريرية هو إيجاد الوسائل الأكثر فعالية في تخفيف معاناة البشر بجميع أشكالها، وقد وُجدت الآلية الداخلية للتسليم لتكون ذات منفعة عملية عظيمة وقد تم شرحها في هذا الكتاب.
+          </p>
+          
+         
+           </div>
+
+
+          <div class="col-lg-7 "
+            style="box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            background-color: rgb(255, 255, 255);
+            padding: 3%;
+           margin-top: 4%;
+           text-align: center;">
+           
+           <h3>اطلب نسختك الآن :</h3>
+           <label style="margin-top:3% ; ">الكمية : </label>
+           <input  name="qun" class="no-arrow" value="1" type="number"
+           style=" width:10%; display: inline;">
+          <br>
+          <label style="margin-top:5% ; "> الولاية :   </label>
+          <select  class="form-control" id="sel2" style=" width:15%; display: inline;">
+            <option>قالمة </option>
+            <option> عنابة </option>
+            <option>سكيكدة</option>
+            <option>العاصمة</option>
+            <option>سطيف</option>
+            <option>اخرى</option>
+          </select><br>
+        <label style="margin-top:5% ;" > رقم الهاتف :   </label>
+        <input id="phone" name="phone"  type="tel" placeholder="رقم هاتفك..."><br>
+          <label style="margin-top:5% ; "> السعر :   </label> 
+          <span >1000.00 DA</span><br>
+          <label style="margin-top:5% ; "> سعر التوصيل :   </label> 
+          <span >500.00 DA</span><br>
+          <label style="margin-top:5% ; ">  السعر الاجمالي  :   </label> 
+          <span class="price">1000.00 DA</span><br>
+          <button type="button" class="btn btn-success"
+          style="font-size: large; margin-top: 5%;">   <i class="fas fa-shopping-cart"></i> اضاقة الى السلة </button>
+       
+        </div>  
+        </article>  
+
+        <div class="container"  style="margin-top: 5%;"    data-aos="zoom-in" >
+            <!--   <div class="row row-cols-2 
+                row-cols-md-5>   -->
+                <h1 style="text-align: center; color: azure;
+                text-shadow: 1px 1px 1px #000;" >ابرز اصداراتنا ..</h1>
+            <div class="row justify-content-center ">
+                
+                <div class="col-lg-2 col-md-3 col-sm-3 book ">
+                    <a class="ripple " href="#!">
+                    <img class="img  lazyloaded " width="160px" height="200px"
+                     src="./static/img/3.webp" alt=""  style="margin-top: 10px ; ">
+                     <h5>صاحب الظل الطويل </h5>
+                     <p>جين ويبستر </p> 
+                     <span class="price">1000.00 DA</span>
+                </a>
+            </div>
+            <div class="col-lg-2 col-md-3 col-sm-4 book ">
+                <a class="ripple " href="#!">
+                <img class="img  lazyloaded " width="160px" height="200px"
+                 src="./static/img/4.webp" alt=""  style="margin-top: 10px ; ">
+                
+                <h5>عدوي اللدود </h5>
+                <p>جين ويبستر </p> 
+                <span class="price">1200.00 DA</span>
+                
+            </a>
+        </div>
+        <div class="col-lg-2 col-md-3 col-sm-4 book ">
+            <a class="ripple " href="#!">
+            <img class="img  lazyloaded " width="160px" height="200px"
+             src="./static/img/5.jpg" alt=""  style="margin-top: 10px ; ">
+             <h5>مكتبة منتصف الليل </h5>
+             <p>مات هيغ </p> 
+             <span class="price">1000.00 DA</span>
+        </a>
+    </div>
+    <div class="col-lg-2 col-md-3 col-sm-5 book ">
+        <a class="ripple " href="#!">
+        <img class="img  lazyloaded " width="160px" height="200px"
+         src="./static/img/8.jpg" alt=""  style="margin-top: 10px ; ">
+         <h5> السماح بالرحيل</h5>
+         <p> ديفيد هوكينز</p> 
+         <span class="price">1200.00 DA</span>
+    </a>
+</div>
+            
+       
+                </div>
+        </div>
+        
+        
+    
+<footer>
+    <div class="footer-content" data-aos="zoom-out-down">
+        <h3>- مكتبة واحدة .. حيوات عديدة-</h3>
+        <p>إذا كنْـتَ لا تحبّ القِراءة فأنتَ لَـم تجِد الكتَاب المُناسب بعْـد.  _ ج. ك. رولينج</p>
+        <p>في مكتبتنا يمكنك ان تجد ذلك الكتاب الذي يجعلك تبحث عن المزيد</p>
+        
+        <ul class="socials">
+            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fab fa-google"></i></a></li>
+            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+            <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+            <li><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+         </ul>
+            </div>
+
+
+            
+    <div class="container" style="margin-top: solid 2px rgb(48, 45, 45);" data-aos="zoom-out"> 
+        <!--    
+            <div class="row row-cols-2 
+            row-cols-md-5>   -->
+        <div class="row justify-content-center">
+            
+            <div class="col-sm-6 col-xs-12 col-md-4 col-lg-3 footer-nav" >
+                
+                <ul> <h4 style="color: #45608b"> حول مكتبتنا :</h4>
+                    <li><a href="#"> من نحن </a></li>
+                    <li><a href="#"> كيف تقتني الكتب من مكتبتنا</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-6 col-xs-12 col-md-4 col-lg-3 footer-nav" >
+                
+                <ul> <h4 style="color: #45608b"> تواصل معنا  :</h4>
+                    <li><a href="#"> <i class="fa fa-phone"></i> +213.666.123.456</a></li>
+                    <li><a href="#"> <i class="fa fa-phone"></i> +213.37.000.123</a></li>
+                    
+                </ul>
+            </div>
+            <div class="col-sm-6 col-xs-12 col-md-4 col-lg-3 footer-nav">
+                
+                <ul> <h4 style="color: #45608b"> مقرنا:</h4>
+                    <li><a href="#"> <i class="fas fa-map-marker-alt"></i> مقرنا في الشرق الجزائري  </a></li>
+                    <li><a href="#"> <i class="fas fa-map-marker-alt"></i> فروعنا في الغرب و الجنوب   </a></li>
+                    
+                </ul>
+            </div>
+            
+           
+            
+        </div>
+    </div>  
+  
+   <p style="color: rgba(255, 255, 255, 0.548); font-size: small; padding-left: 5px;"> that's all</p>
+
+
+
+</footer>
+<script src="./static/bootstrap/js/aos.js"></script>
+<script>
+    AOS.init();
+  </script>
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+</body>
+
+
+</html>

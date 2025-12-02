@@ -1,0 +1,50 @@
+
+        
+        <div class="container" data-aos="zoom-in" >
+            <!--   <div class="row row-cols-2 
+                row-cols-md-5>   -->
+            <div class="row justify-content-center ">
+                
+                <div class="col-lg-2 col-md-3 col-sm-4 book ">
+                    <a class="ripple " href="#!">
+                    <img class="img  lazyloaded " width="160px" height="200px"
+                     src="./static/img/book2.jpg" alt=""  style="margin-top: 10px ; ">
+                     <h5>IT END WITH US </h5>
+                     <p>un livre par L'auteur </p> 
+                     <span class="price">2000.00 DA</span>
+                </a>
+            </div>
+            <div class="col-lg-2 col-md-3 col-sm-4 book ">
+                <a class="ripple " href="#!">
+                <img class="img  lazyloaded " width="160px" height="200px"
+                 src="./static/img/book3.jpg" alt=""  style="margin-top: 10px ; ">
+                
+                <h5>Le titre </h5>
+                <p>un livre par L'auteur </p> 
+                <span class="price">500.00 DA</span>
+                
+            </a>
+        </div>
+        <div class="col-lg-2 col-md-3 col-sm-4 book ">
+            <a class="ripple " href="#!">
+            <img class="img  lazyloaded " width="160px" height="200px"
+             src="./static/img/book1.jpg" alt=""  style="margin-top: 10px ; ">
+             <h5>Le titre </h5>
+             <p>un livre par L'auteur </p> 
+             <span class="price">500.00 DA</span>
+        </a>
+    </div>
+    <div class="col-lg-2 col-md-3 col-sm-5 book ">
+        <a class="ripple " href="#!">
+        <img class="img  lazyloaded " width="160px" height="200px"
+         src="./static/img/book4.jpg" alt=""  style="margin-top: 10px ; ">
+         <h5>Le titre </h5>
+         <p>un livre par L'auteur </p> 
+         <span class="price">500.00 DA</span>
+    </a>
+</div>
+            
+       
+                </div>
+        </div>
+        

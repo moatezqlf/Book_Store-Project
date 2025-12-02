@@ -1,0 +1,63 @@
+
+/* ---------------------------SEARCH BAR--------------------*/
+.article1{
+    text-align: center;
+    padding: 30px;
+    margin-top: 120px;
+    color: rgb(255, 255, 255);
+    background-color: #151d29 ;
+    font-family: 'Segoe UI';
+    border-bottom: 10px solid #c84a3198;
+    
+}
+.body2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   margin-bottom: 80px;
+   
+}
+.search-container{
+    background: #fff;
+    height: 40px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.8s;
+box-shadow:  1px 1px 3px 0 rgba(255,255,255,.3);
+    margin-left: 20px;
+}
+
+
+.search-container:hover > .search-input{
+    width: 400px;
+}
+
+.search-container .search-input{
+    background: transparent;
+    border: none;
+    outline:none;
+    width: 0px;
+    font-weight: 500;
+    font-size: 20px;
+    transition: 0.8s;
+
+}
+
+.search-container .search-btn .fas{
+    color: #242424d5;
+}
+
+@keyframes hoverShake {
+  0% {transform: skew(0deg,0deg);}
+  25% {transform: skew(5deg, 5deg);}
+  75% {transform: skew(-5deg, -5deg);}
+  100% {transform: skew(0deg,0deg);}
+}
+
+.search-container:hover{
+  animation: hoverShake 0.15s linear 3;
+}
